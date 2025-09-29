@@ -16,7 +16,7 @@ In this demo, we're using:
 
 ## Why We Need an Rspack Preprocessor
 
-1. **Consistency**: Projects using rspack for their main build should use rspack for test preprocessing too
+1. **Consistency**: Projects using rspack for their main build can use rspack for test preprocessing too
 2. **Performance**: Rspack is faster than webpack, which would speed up test execution
 3. **Compatibility**: As projects migrate from webpack to rspack, all tooling should be updated
 4. **Maintenance**: Maintaining two different bundler configurations (webpack for tests, rspack for app) is inefficient
