@@ -1,0 +1,9 @@
+{
+  "nonGlobalStepDefinitions": true,
+  "stepDefinitions": [
+    "cypress/e2e/step_definitions/**/*.{js,ts}"
+  ],
+  "supportFile": "cypress/support/e2e.ts",
+  "omitFiltered": true,
+  "filterSpecs": true
+}
